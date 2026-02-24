@@ -1,0 +1,300 @@
+body,
+section {
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    padding: 20px 40px;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+.left,
+.right {
+    display: flex;
+    gap: 20px;
+}
+
+.left a,
+.right a {
+    text-decoration: none;
+    color: #000;
+}
+
+.logo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.logo1 {
+    margin: 60px 80px;
+    max-width: 500px;
+}
+
+.btn {
+    background: orange;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.container {
+    position: absolute;
+    right: 80px;
+    top: -40px;
+}
+
+.title {
+    text-align: center;
+    margin-top: 210px;
+    font-size: 28px;
+}
+
+.room {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.room>div {
+    width: 300px;
+    height: 300px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 5px 5px 5px red;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.room>div:hover {
+    transform: translateY(-10px);
+    box-shadow: 8px 8px 15px rgba(255, 0, 0, 0.5);
+    cursor: pointer;
+}
+.room>div img {
+    width: 100%;
+    height: 70%;
+    object-fit: cover;
+}
+
+.center-text {
+    text-align: center;
+    margin: 100px auto;
+    max-width: 600px;
+}
+
+.logo2 {
+    margin: 100px 80px;
+    position: relative;
+    max-width: 500px;
+}
+
+.container2 {
+    position: absolute;
+    right: -600px;
+    top: 0;
+}
+
+.btn2 {
+    color: orange;
+}
+
+.logo3 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 100px 80px;
+}
+
+.container3 img {
+    width: 400px;
+}
+
+.logo3-text {
+    max-width: 500px;
+}
+
+.logo3-text h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.logo3-text p {
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+.btn3 {
+  color: orange;
+}
+.logo4{
+        margin: 100px 80px;
+            position: relative;
+            max-width: 500px;
+}
+.container4 {
+    position: absolute;
+    right: -600px;
+    top: -40px;
+}
+
+.logo5 {
+    position: absolute;
+    top:2750px;
+    right: 0;
+    max-width: 500px;
+
+}
+.container5{
+    position: absolute;
+    top: 2650px;
+}
+.title2 {
+    text-align: center;
+    margin-top: 870px;
+    font-size: 28px;
+}
+.products {
+    display: flex;
+    background: #f3f3f3;
+}
+
+.card {
+    width: 280px;
+    background: white;
+    text-align: center;
+    padding: 30px 20px;
+    border-right: 1px solid #e5e5e5;
+}
+
+.card:last-child {
+    border-right: none;
+}
+
+.img {
+    width: 100%;
+    background: white;
+    margin-bottom: 20px;
+}
+
+span {
+    color: #ff6b35;
+    font-weight: bold;
+}
+section {
+    display: flex;
+    margin: 0;
+}
+
+.orangeimg img {
+    object-fit: cover;
+}
+
+.orangebox {
+    background: orange;
+    color: white;
+    padding: 40px;
+}
+
+.orangebox button {
+    background: white;
+    color: black;
+    border: none;
+    padding: 15px 30px;
+    cursor: pointer;
+}
+.title3{
+    text-align: center;
+    font-size: 28px;
+}
+.reviews {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 60px 0;
+}
+
+.box {
+    width: 200px;
+    height: 200px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 5px 5px 5px red;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 30px;
+    transition: 0.3s;
+}
+
+.box:hover {
+    transform: translateY(-10px);
+}
+
+.rating {
+    font-size: 22px;
+    color: gold;
+    margin-bottom: 20px;
+}
+
+.message {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+.box5 {
+    width: 1280px;
+    height: 612px;
+    background-color: #F6CFCA;
+    
+}
+.textbox5{
+    text-align: center;
+    font-size: 100px;
+}
+.brands {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    align-items: center;
+}
+
+.brands img {
+    height: 20px;
+}
+.grey {
+    width: 1280px;
+    height: 612px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #FBF8F5;
+}
+
+.h22 {
+    font-size: 40px;
+    text-align: center;
+}
+
+.btn22 {
+    background: orange;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 16px;
+}
